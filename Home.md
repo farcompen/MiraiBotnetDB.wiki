@@ -7,6 +7,6 @@ Project DB has 111143 Unique Ip Adress in database. (19 dec2017)
 
 Also been created a python script in order to print data in db 
 
-I advice sqllite manager firefox to manage db 
+Advice sqllite manager firefox to manage db 
 
  
